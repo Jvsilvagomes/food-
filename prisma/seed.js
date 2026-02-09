@@ -11,9 +11,9 @@ const prisma = new PrismaClient({ adapter });
 async function main() {
     console.log('🌱 Iniciando seed...');
 
-    await prisma.food.deleteMany();
+    await prisma.comida.deleteMany();
 
-    await prisma.food.createMany({
+    await prisma.comida.createMany({
         data: [
             {
                 name: 'Hambúrguer Artesanal',

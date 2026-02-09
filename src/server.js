@@ -1,6 +1,6 @@
 import express from 'express';
 import 'dotenv/config';
-import foodRoutes from './routes/foodRoute.js';
+import comidaRoutes from './routes/comidaRoute.js';
 
 const app = express();
 app.use(express.json());
@@ -12,7 +12,7 @@ app.get('/', (req, res) => {
 });
 
 // Rotas
-app.use('/foods', foodRoutes);
+app.use('/comidas', comidaRoutes);
 
 app.use((req, res) => {
     res.status(404).json({ error: 'Rota não encontrada' });
